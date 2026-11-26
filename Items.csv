@@ -1,0 +1,13 @@
+itemId,itemName,description,itemType,usableBy,tags
+7,Leather Saddle,A sturdy leather riding saddle,Wearable,Pet,leather|riding
+3,Red Apple,A fresh red apple,Food,Pet,fruit|common
+10,Ornate Armor,Protective iron armor,Wearable,Trainer,metal|battle
+1,Iron Ore,An unrefined metal,Material,,metal|crafting
+5,Blue Butterfly,A small blue butterfly,Companion,Pet,insect|spring festival
+9,Apple Pie,"A sweet pie made with apples, sugar and spices",Food,Pet,fruit|dessert
+12,Snowflake Necklace,A necklace shaped like a snowflake,Wearable,Trainer,jewelry|winter festival
+2,Oak Wood,A piece of oak wood,Material,,wood|crafting
+4,Green Apple,A crisp green apple,Food,Pet,fruit|common
+6,Enhanced Fangs,Equipment that strengthens a pet's bite,Wearable,Pet,battle|equipment
+11,Snow Fox,A small white fox,Companion,Trainer,animal|winter festival
+13,Cursed Apple Pie,Best advice? Don't eat it.,Food,,cursed item|Halloween

@@ -1,0 +1,22 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# Generated build files
+Makefile.win
+
+# Dev-C++ temporary and layout files
+*.layout
+*.dev.bak
+*.bak
+
+# Temporary testing files
+TestItems.csv
+TestCatalog.csv
+Items - Copy.csv
+
+# Windows system files
+Thumbs.db
+Desktop.ini
